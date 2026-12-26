@@ -8,20 +8,36 @@ app_file: app.py
 pinned: false
 ---
 
-# 🚀 CloudOps Environment v4
-This environment is live and ready for AI agent evaluation.
+# CloudOps Environment v4
 
-### 🔗 Mentor Access Links
-* **[Click here to open Interactive API Docs (Swagger UI)](https://rmadhadik-cloudops-eval-v4.hf.space/docs)**
-* **[Click here to view Current Environment State (JSON)](https://rmadhadik-cloudops-eval-v4.hf.space/state)**
+An **OpenEnv-compliant** simulation environment built for evaluating AI agents on multi-step DevOps tasks — provisioning storage, deploying compute, and applying IAM policies inside a sandboxed environment.
+
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-containerized-2496ED?style=flat-square&logo=docker&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-2ea043?style=flat-square)
 
 ---
 
-## 📝 Project Overview
-This is an **OpenEnv-compliant** simulation. It allows AI agents to practice multi-step DevOps tasks like provisioning storage and compute resources in a safe, sandboxed environment.
+## Mentor Access Links
 
-### Action Space
-The agent can execute the following commands:
-1. `create_bucket`: Provision S3-style storage.
-2. `provision_ec2`: Deploy a virtual server instance.
-3. `add_policy`: Apply IAM security configurations.
+- [Interactive API Docs (Swagger UI)](https://rmadhadik-cloudops-eval-v4.hf.space/docs)
+- [Current Environment State (JSON)](https://rmadhadik-cloudops-eval-v4.hf.space/state)
+
+## Action Space
+
+| Action | Description |
+| :--- | :--- |
+| `create_bucket` | Provision S3-style storage |
+| `provision_ec2` | Deploy a virtual server instance |
+| `add_policy` | Apply IAM security configurations |
+
+## Running with Docker
+
+```bash
+docker build -t cloudops-sim .
+docker run -p 7860:7860 cloudops-sim
+```
+
+## License
+
+Licensed under the [MIT License](LICENSE).
